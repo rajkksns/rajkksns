@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 148" width="100%" role="img" aria-label="Technical Systems Matrix">
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Nirmala UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Consolas, Menlo, monospace; }
+  </style>
+  <rect x="1" y="1" width="958" height="146" rx="8" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1"/>
+  <g>
+    <rect x="21" y="12" width="216" height="124" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="21" y="12" width="216" height="3" rx="1" fill="#B45309"/>
+    <text x="35" y="33" class="mono" font-size="10.5" font-weight="700" letter-spacing="0.7" fill="#B45309">01 // AGENTS &amp; LLMS</text>
+    <line x1="33" y1="43" x2="225" y2="43" stroke="#CBD5E1" stroke-width="1"/>
+    <circle cx="37" cy="60" r="2" fill="#B45309"/>
+    <text x="47" y="64" class="sans" font-size="12" fill="#0F172A">Google Gemini</text>
+    <circle cx="37" cy="80" r="2" fill="#B45309"/>
+    <text x="47" y="84" class="sans" font-size="12" fill="#0F172A">Amazon Bedrock</text>
+    <circle cx="37" cy="100" r="2" fill="#B45309"/>
+    <text x="47" y="104" class="sans" font-size="12" fill="#0F172A">Strands Agents</text>
+    <circle cx="37" cy="120" r="2" fill="#B45309"/>
+    <text x="47" y="124" class="sans" font-size="12" fill="#0F172A">MCP Servers &amp; RAG</text>
+  </g>
+  <g>
+    <rect x="255" y="12" width="216" height="124" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="255" y="12" width="216" height="3" rx="1" fill="#0F766E"/>
+    <text x="269" y="33" class="mono" font-size="10.5" font-weight="700" letter-spacing="0.7" fill="#0F766E">02 // CLOUD &amp; PIPELINES</text>
+    <line x1="267" y1="43" x2="459" y2="43" stroke="#CBD5E1" stroke-width="1"/>
+    <circle cx="271" cy="60" r="2" fill="#0F766E"/>
+    <text x="281" y="64" class="sans" font-size="12" fill="#0F172A">Python &amp; Node.js</text>
+    <circle cx="271" cy="80" r="2" fill="#0F766E"/>
+    <text x="281" y="84" class="sans" font-size="12" fill="#0F172A">AWS S3 / Textract</text>
+    <circle cx="271" cy="100" r="2" fill="#0F766E"/>
+    <text x="281" y="104" class="sans" font-size="12" fill="#0F172A">DynamoDB &amp; Supabase</text>
+    <circle cx="271" cy="120" r="2" fill="#0F766E"/>
+    <text x="281" y="124" class="sans" font-size="12" fill="#0F172A">Alpine Docker / Render</text>
+  </g>
+  <g>
+    <rect x="489" y="12" width="216" height="124" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="489" y="12" width="216" height="3" rx="1" fill="#0369A1"/>
+    <text x="503" y="33" class="mono" font-size="10.5" font-weight="700" letter-spacing="0.7" fill="#0369A1">03 // WEB &amp; GRAPHICS</text>
+    <line x1="501" y1="43" x2="693" y2="43" stroke="#CBD5E1" stroke-width="1"/>
+    <circle cx="505" cy="60" r="2" fill="#0369A1"/>
+    <text x="515" y="64" class="sans" font-size="12" fill="#0F172A">TypeScript &amp; Next.js</text>
+    <circle cx="505" cy="80" r="2" fill="#0369A1"/>
+    <text x="515" y="84" class="sans" font-size="12" fill="#0F172A">Raw WebGL &amp; GLSL</text>
+    <circle cx="505" cy="100" r="2" fill="#0369A1"/>
+    <text x="515" y="104" class="sans" font-size="12" fill="#0F172A">Three.js &amp; Vite</text>
+    <circle cx="505" cy="120" r="2" fill="#0369A1"/>
+    <text x="515" y="124" class="sans" font-size="12" fill="#0F172A">Streamlit UI</text>
+  </g>
+  <g>
+    <rect x="723" y="12" width="216" height="124" rx="5" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <rect x="723" y="12" width="216" height="3" rx="1" fill="#C2410C"/>
+    <text x="737" y="33" class="mono" font-size="10.5" font-weight="700" letter-spacing="0.7" fill="#C2410C">04 // LABS &amp; ANALYSIS</text>
+    <line x1="735" y1="43" x2="927" y2="43" stroke="#CBD5E1" stroke-width="1"/>
+    <circle cx="739" cy="60" r="2" fill="#C2410C"/>
+    <text x="749" y="64" class="sans" font-size="12" fill="#0F172A">DC Circuit Simulation</text>
+    <circle cx="739" cy="80" r="2" fill="#C2410C"/>
+    <text x="749" y="84" class="sans" font-size="12" fill="#0F172A">ESP32 IoT Telemetry</text>
+    <circle cx="739" cy="100" r="2" fill="#C2410C"/>
+    <text x="749" y="104" class="sans" font-size="12" fill="#0F172A">AST &amp; CVE Scanning</text>
+    <circle cx="739" cy="120" r="2" fill="#C2410C"/>
+    <text x="749" y="124" class="sans" font-size="12" fill="#0F172A">Video Alpha Matting</text>
+  </g>
+</svg>

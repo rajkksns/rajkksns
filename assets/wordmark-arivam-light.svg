@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 36" width="220" height="36" fill="none" role="img" aria-label="Arivam">
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Nirmala UI', Helvetica, Arial, sans-serif; }
+  </style>
+  <g transform="translate(2, 2) scale(0.5)">
+    <rect width="64" height="64" rx="14" fill="#0E1A2B"/>
+    <circle cx="14" cy="14" r="2.2" fill="#14B8A6" opacity="0.6"/>
+    <circle cx="50" cy="14" r="2.2" fill="#14B8A6" opacity="0.6"/>
+    <circle cx="14" cy="50" r="2.2" fill="#14B8A6" opacity="0.6"/>
+    <circle cx="50" cy="50" r="2.2" fill="#14B8A6" opacity="0.6"/>
+    <path d="M32 13L49 48H39.5L32 32.5L24.5 48H15L32 13Z" stroke="#FF6B2B" stroke-width="3.6" stroke-linejoin="round"/>
+    <path d="M22.5 39.5C27.5 35.5 36.5 35.5 41.5 39.5" stroke="#14B8A6" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M32 7C34.4 10.6 34.4 13.8 32 16C29.6 13.8 29.6 10.6 32 7Z" fill="#F3DF6D"/>
+  </g>
+  <text x="44" y="25" class="sans" font-size="22" font-weight="800" letter-spacing="-0.4" fill="#0F172A">Arivam</text>
+  <rect x="132" y="7" width="66" height="22" rx="5" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1"/>
+  <text x="165" y="22" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="#B45309">அறிவம்</text>
+</svg>

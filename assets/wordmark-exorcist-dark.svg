@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 36" width="220" height="36" fill="none" role="img" aria-label="Code Exorcist">
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+  </style>
+  <rect x="2" y="2" width="32" height="32" rx="7" fill="#1C1412" stroke="#7C2D12" stroke-width="1.2"/>
+  <path d="M10 13 L15 18 L10 23" stroke="#FB923C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="18" y1="23" x2="25" y2="23" stroke="#F8FAFC" stroke-width="2.2" stroke-linecap="round"/>
+  <polygon points="24,9 26.5,12.5 24,16 21.5,12.5" fill="#FB923C"/>
+  <text x="44" y="25" class="sans" font-size="22" font-weight="800" letter-spacing="-0.4">
+    <tspan fill="#F8FAFC">Code </tspan><tspan fill="#FB923C">Exorcist</tspan>
+  </text>
+</svg>
